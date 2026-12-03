@@ -9,12 +9,30 @@
             // a]
             // When the copy varible modified, the another varible will remain
             // the same because struct is a value type. 
-            
+
             // b]
             // When any varible modified, the another varible will modified also
             // because they have the same address of the object because the class is reference type.
 
             #endregion
+
+            #region Question 2
+
+            // a]
+            // 1] you can access all the fields inside or outside class and cannot make any 
+            // field (readOnly), but you can set it to any value from anywhere (No Control Over Data).
+            // 2] you cannot make any validation when setting any field, any value 
+            // will stored on it
+            // 3] any change in this public fields will make error and you must 
+            // change it also and make it the same in the class.
+
+            // b]
+            // Using private fields and public properties improves encapsulation by hiding internal data,
+            // controlling access, and making validation
+
+            #endregion
+
+
         }
     }
 }
