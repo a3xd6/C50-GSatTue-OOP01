@@ -6,9 +6,9 @@ namespace C50_GSatTue_OOP01.Structs
 {
     internal struct DeliveryAddress
     {
-        public string City { get; set; }
-        public string Street { get; set; }
-        public int BuildingNumber { get; set; }
+        public string City;
+        public string Street;
+        public int BuildingNumber;
 
         public DeliveryAddress(string city,string street,int buildingNumber)
         {
