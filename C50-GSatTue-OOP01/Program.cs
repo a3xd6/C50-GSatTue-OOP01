@@ -1,9 +1,14 @@
-﻿namespace C50_GSatTue_OOP01
+﻿using C50_GSatTue_OOP01.Structs;
+
+namespace C50_GSatTue_OOP01
 {
     internal class Program
     {
         static void Main(string[] args)
         {
+
+            #region Part 01 : Theoretical Questions
+
             #region Question 1
 
             // a]
@@ -32,6 +37,29 @@
 
             #endregion
 
+            #endregion
+
+            #region Part 02 : Practical
+
+            #region Question 1
+
+            DeliveryAddress deliveryAddress01 = new DeliveryAddress("Cairo", "Tahrir Street", 15);
+            DeliveryAddress deliveryAddress02 = deliveryAddress01;
+
+            deliveryAddress02.City = "Giza";
+            deliveryAddress02.Street = "Nile Street";
+            deliveryAddress02.BuildingNumber = 10;
+
+            Console.WriteLine("Original Address:");
+            Console.WriteLine(deliveryAddress01.GetFullAddress());
+            Console.WriteLine("Copied Address:");
+            Console.WriteLine(deliveryAddress02.GetFullAddress());
+
+
+
+            #endregion
+
+            #endregion
 
         }
     }
