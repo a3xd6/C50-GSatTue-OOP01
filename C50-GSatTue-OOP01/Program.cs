@@ -43,23 +43,174 @@ namespace C50_GSatTue_OOP01
 
             #region Question 1
 
-            DeliveryAddress deliveryAddress01 = new DeliveryAddress("Cairo", "Tahrir Street", 15);
-            DeliveryAddress deliveryAddress02 = deliveryAddress01;
+            //DeliveryAddress deliveryAddress01 = new DeliveryAddress("Cairo", "Tahrir Street", 15);
+            //DeliveryAddress deliveryAddress02 = deliveryAddress01;
 
-            deliveryAddress02.City = "Giza";
-            deliveryAddress02.Street = "Nile Street";
-            deliveryAddress02.BuildingNumber = 10;
+            //deliveryAddress02.City = "Giza";
+            //deliveryAddress02.Street = "Nile Street";
+            //deliveryAddress02.BuildingNumber = 10;
 
-            Console.WriteLine("Original Address:");
-            Console.WriteLine(deliveryAddress01.GetFullAddress());
-            Console.WriteLine("Copied Address:");
-            Console.WriteLine(deliveryAddress02.GetFullAddress());
+            //Console.WriteLine("Original Address:");
+            //Console.WriteLine(deliveryAddress01.GetFullAddress());
+            //Console.WriteLine("Copied Address:");
+            //Console.WriteLine(deliveryAddress02.GetFullAddress());
+
+
+
+            #endregion
+
+
+            #region Question 6
+
+            #region a]
+
+            //DeliveryCenter center = new DeliveryCenter();
+            #endregion
+
+
+            #region b] & c]
+
+           
+            //for (int i = 0; i < 3; i++)
+            //{
+
+            //    bool isParsed;
+            //    Console.WriteLine($"Enter Shipment {i + 1} Data");
+
+
+            //    string trackCode;
+            //    do
+            //    {
+
+            //        Console.Write("Tracking Code: ");
+            //        trackCode = Console.ReadLine()!;
+            //    }
+            //    while (string.IsNullOrWhiteSpace(trackCode));
+
+
+            //    string desc;
+            //    do
+            //    {
+
+            //        Console.Write("Description: ");
+            //        desc = Console.ReadLine()!;
+            //    }
+            //    while (string.IsNullOrWhiteSpace(desc));
+
+
+            //    double wei;
+            //    do
+            //    {
+
+            //        Console.Write("Weight: ");
+            //        isParsed = double.TryParse(Console.ReadLine(), out wei);
+            //    }
+            //    while (!isParsed);
+
+
+            //    decimal delFee;
+            //    do
+            //    {
+
+            //        Console.Write("Delivery Fee: ");
+            //        isParsed = decimal.TryParse(Console.ReadLine(), out delFee);
+            //    }
+            //    while (!isParsed);
+
+
+
+
+            //    string city;
+            //    do
+            //    {
+
+            //        Console.Write("City: ");
+            //        city = Console.ReadLine()!;
+            //    }
+            //    while (string.IsNullOrWhiteSpace(city));
+
+
+
+            //    string street;
+            //    do
+            //    {
+
+            //        Console.Write("Sreet: ");
+            //        street = Console.ReadLine()!;
+            //    }
+            //    while (string.IsNullOrWhiteSpace(street));
+
+
+
+            //    int buildNum;
+            //    do
+            //    {
+            //        Console.Write("Building Number: ");
+            //        isParsed = int.TryParse(Console.ReadLine(), out buildNum);
+
+            //    }
+            //    while (!isParsed);
+
+
+            //    Shipment shipment = new Shipment(trackCode, desc, wei, delFee, new DeliveryAddress(city, street, buildNum));
+            //    center.AddShipment(shipment);
+
+            //    Console.WriteLine("Shipment added successfully.");
+            //}
+
+            #endregion
+
+
+            #region d]
+
+            //Console.WriteLine("All Shipments");
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    center[i].PrintShipment();
+            //}
+
+            #endregion
+
+
+            #region e], f], g]
+
+            //Console.Write("Enter a tracking code to search: ");
+            //string trackCodeSearch = Console.ReadLine()!;
+
+            //if (center[trackCodeSearch].TrackingCode == trackCodeSearch)
+            //{
+            //    Console.WriteLine("Shipment found: ");
+            //    center[trackCodeSearch].PrintShipment();
+            //}
+            //else
+            //    Console.WriteLine("Shipment not found");
+
+            #endregion
+
+
+            #region h]
+
+            //DeliveryAddress deliveryAddressOriginal=new DeliveryAddress("Cairo","Tahrir Street",15);
+            //DeliveryAddress deliveryAddressCopy = deliveryAddressOriginal;
+
+            //deliveryAddressCopy.Street = "Makram Ebied Street";
+            //deliveryAddressCopy.BuildingNumber = 20;
+
+            //Console.WriteLine("Original Address:");
+            //Console.WriteLine(deliveryAddressOriginal.GetFullAddress());
+            //Console.WriteLine("Copy Address:");
+            //Console.WriteLine(deliveryAddressCopy.GetFullAddress());
+
+            #endregion
+
 
 
 
             #endregion
 
+
             #endregion
+
 
         }
     }
