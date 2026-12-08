@@ -57,9 +57,9 @@ namespace C50_GSatTue_OOP01.Structs
         }
         public DeliveryAddress Destination { get; set; }
 
-        public double EstimatedCost
+        public decimal EstimatedCost
         {
-            get => (double) DeliveryFee + (Weight * 5);
+            get => DeliveryFee + ((decimal)Weight * 5);
         }
 
 

@@ -48,7 +48,7 @@ namespace C50_GSatTue_OOP01.Structs
             get
             {
                 for(int i=0;i<shipments.Length;i++)
-                        if (shipments[i].TrackingCode==trackingCode)
+                        if (string.Equals(shipments[i].TrackingCode,trackingCode,StringComparison.OrdinalIgnoreCase))
                             return shipments[i];
                 return default;
                 
